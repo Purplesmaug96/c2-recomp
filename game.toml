@@ -1,0 +1,23 @@
+[game]
+name = "Crash Bandicoot 2 - Cortex Strikes Back"
+id = "SCUS-94154"
+exe = "input/SCUS_941.54"
+disc = "/hdd/Games/Crash Bandicoot 2 - Cortex Strikes Back/Crash Bandicoot 2 - Cortex Strikes Back.cue"
+load_address = "0x80010000"
+entry_pc = "0x80049B2C"
+text_size = "0x50000"
+stack_base = "0x801FFFF0"
+
+[recompiler]
+seeds = "seeds/functions.txt"
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+strict = true
+out_dir = "generated"
+
+[runtime]
+window_title = "Crash Bandicoot 2 - Cortex Strikes Back Recompiled"
+bios_hle = false
+overlay_cache = true
+
+[video]
+renderer = "opengl"
