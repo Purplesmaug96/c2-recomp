@@ -1,0 +1,8 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Crash Bandicoot 2: Cortex Strikes Back",
+  "wikidata": "Q569822",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "Psxrecomp"
+}
